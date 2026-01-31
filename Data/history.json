@@ -1,0 +1,1 @@
+[{"series_id": "test-series", "game_id": "test-game", "timestamp": "2026-02-01T00:00:00", "players": {"Player1": {"alive": true, "hp_bucket": "80-100", "weapon": "Vandal"}, "Player2": {"alive": false, "hp_bucket": "0", "weapon": "Classic"}}}]
